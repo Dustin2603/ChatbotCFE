@@ -1,0 +1,51 @@
+numero_cliente,nombre,numero_servicio,saldo_mxn,pagos_pendientes,estatus_pago,fecha_limite_pago,tarifa,direccion,numero_reporte,estatus_reporte,fecha_reporte
+C7877893,Ana López,S2879217421,1508.34,0,En convenio,2026-03-04,1B,"Calle 168 #757, Col. Poniente",R81003390,Cerrado,2026-01-28
+C7938347,Luis Hernández,S0174681453,1436.08,0,Pendiente,2026-03-08,1A,"Calle 197 #111, Col. Oriente",,,
+C6100330,María García,S7666193451,871.39,0,En convenio,2026-03-14,1A,"Calle 31 #138, Col. Norte",R77283783,Asignado,2026-01-22
+C6166304,José Martínez,S9403269910,2770.04,1,En convenio,2026-02-26,1E,"Calle 3 #792, Col. Poniente",,,
+C6111393,Carmen Rodríguez,S0955972979,0.00,0,Pagado,2026-03-10,GDBT,"Calle 40 #319, Col. Norte",R32836791,Cerrado,2026-02-14
+C1108436,Juan Pérez,S4697482123,1342.04,0,Vencido,2026-02-24,1A,"Calle 53 #767, Col. Centro",R73002458,Pendiente de visita,2026-02-09
+C1527589,Lucía Sánchez,S2900754009,1781.32,3,Pendiente,2026-03-13,1A,"Calle 80 #327, Col. Norte",R85025517,En proceso,2025-12-24
+C6079096,Miguel Torres,S6909111146,2038.98,3,En convenio,2026-03-04,1A,"Calle 119 #859, Col. Poniente",R80491703,En proceso,2026-01-17
+C9740542,Sofía Ramírez,S9382577356,1864.52,1,En convenio,2026-03-15,1C,"Calle 207 #773, Col. Norte",R95322750,En proceso,2025-12-19
+C4217743,Carlos Flores,S6687597510,778.75,0,Vencido,2026-03-08,1,"Calle 91 #317, Col. Poniente",R67304320,En proceso,2026-01-20
+C1851337,Elena Gómez,S4207802345,1511.13,1,En convenio,2026-03-17,1A,"Calle 203 #717, Col. Norte",R62773068,Pendiente de visita,2026-01-07
+C8575311,David Ruiz,S3361485405,1413.21,0,En convenio,2026-02-28,DAC,"Calle 141 #432, Col. Sur",,,
+C3160285,Paola Vega,S2728877913,0.00,0,Pagado,2026-03-06,1D,"Calle 132 #864, Col. Poniente",R69342884,Pendiente de visita,2026-01-17
+C3681809,Jorge Castillo,S6080868917,261.02,1,Pendiente,2026-03-19,1F,"Calle 138 #470, Col. Oriente",R77256785,En proceso,2026-02-05
+C6904200,Valeria Navarro,S3230455397,293.68,0,Vencido,2026-03-12,1F,"Calle 51 #719, Col. Poniente",R68928383,Pendiente de visita,2026-02-04
+C8992352,Ricardo Mendoza,S5953331232,2034.41,2,En convenio,2026-02-21,PDBT,"Calle 112 #853, Col. Oriente",,,
+C2360139,Fernanda Ortiz,S5518583171,0.00,0,Pagado,2026-02-24,1B,"Calle 48 #118, Col. Norte",,,
+C4190271,Diego Cruz,S1567685639,0.00,0,Pagado,2026-02-23,1E,"Calle 105 #465, Col. Sur",R39218051,Cerrado,2026-01-12
+C9389544,Adriana Reyes,S1262585626,579.12,1,Pendiente,2026-03-15,1A,"Calle 88 #309, Col. Oriente",R59034453,Cerrado,2026-01-12
+C2816873,Hugo Morales,S1690191347,0.00,0,Pagado,2026-03-10,1D,"Calle 97 #12, Col. Centro",R58886891,Cerrado,2025-12-28
+C1890626,Daniela Romero,S7278990676,796.42,3,Vencido,2026-03-01,1D,"Calle 136 #293, Col. Oriente",R44003902,Cerrado,2025-12-31
+C6056095,Iván Vargas,S1367430817,404.22,1,Pendiente,2026-02-19,1A,"Calle 160 #428, Col. Oriente",R05821572,Cerrado,2026-01-19
+C9496582,Patricia Ríos,S4237184895,769.31,1,Vencido,2026-03-14,PDBT,"Calle 62 #195, Col. Norte",,,
+C3000446,Alberto Silva,S0901384112,1541.76,2,En convenio,2026-03-05,1E,"Calle 91 #216, Col. Sur",R21179376,Atendido,2026-01-24
+C2529548,Camila Herrera,S2659175181,1209.57,3,En convenio,2026-02-27,1A,"Calle 211 #795, Col. Centro",R91475423,Atendido,2026-01-06
+C5515799,Raúl Chávez,S4784753683,236.00,2,Pendiente,2026-03-01,1F,"Calle 174 #406, Col. Poniente",,,
+C9568299,Gabriela Aguilar,S2217403808,444.32,2,Pendiente,2026-03-10,1A,"Calle 216 #824, Col. Oriente",R48151415,En proceso,2026-02-16
+C2163378,Sergio Luna,S5765552778,2253.39,0,Pendiente,2026-03-03,1,"Calle 194 #847, Col. Sur",,,
+C1780850,Montserrat Pineda,S1662326253,1090.12,2,Vencido,2026-03-18,1A,"Calle 16 #483, Col. Sur",R22070970,Atendido,2026-02-11
+C3253939,Óscar Domínguez,S7983724624,1754.92,3,Vencido,2026-03-05,PDBT,"Calle 104 #937, Col. Sur",,,
+C1736032,Karla Fuentes,S6884030757,0.00,0,Pagado,2026-03-03,1B,"Calle 41 #791, Col. Sur",R82948802,Pendiente de visita,2025-12-30
+C2032215,Andrés Salas,S4981771988,850.06,1,En convenio,2026-02-24,1C,"Calle 175 #94, Col. Oriente",R68724546,En proceso,2026-01-13
+C4715121,Mónica Delgado,S6717067349,0.00,0,Pagado,2026-03-18,1F,"Calle 158 #156, Col. Sur",,,
+C4568143,Eduardo Campos,S3615449757,2315.28,0,Pendiente,2026-02-22,1B,"Calle 160 #97, Col. Norte",R60791130,Asignado,2026-02-10
+C6615682,Itzel Cárdenas,S3267569069,1959.67,1,Pendiente,2026-02-26,1D,"Calle 85 #194, Col. Sur",R18638541,Pendiente de visita,2026-01-03
+C2484835,Fabián Molina,S9882938390,1755.92,1,Pendiente,2026-02-22,1F,"Calle 63 #490, Col. Poniente",R51547172,Asignado,2025-12-22
+C9888184,Brenda Núñez,S2592104539,0.00,0,Pagado,2026-03-09,DAC,"Calle 141 #831, Col. Centro",R22469902,Asignado,2026-01-22
+C7028619,Samuel Soto,S6258243950,0.00,0,Pagado,2026-03-02,DAC,"Calle 128 #615, Col. Centro",R99647766,En proceso,2026-01-12
+C1858866,Liliana Guerrero,S0504966954,0.00,0,Pagado,2026-02-21,PDBT,"Calle 217 #458, Col. Norte",,,
+C0718384,Pablo Valencia,S6315869236,1587.05,0,Pendiente,2026-03-06,PDBT,"Calle 203 #134, Col. Centro",R70434052,En proceso,2026-01-20
+C7862593,Rosa Medina,S0407545727,2460.44,1,Vencido,2026-03-17,1C,"Calle 178 #919, Col. Centro",R57028383,Asignado,2025-12-19
+C0145462,Emilio Cabrera,S5761234134,506.84,1,Vencido,2026-03-15,1A,"Calle 70 #382, Col. Poniente",R34234217,En proceso,2026-01-20
+C8180099,Ximena Acosta,S4846912433,0.00,0,Pagado,2026-03-15,GDBT,"Calle 39 #920, Col. Centro",R96070218,Atendido,2026-01-28
+C7084888,Arturo Estrada,S2921963784,2202.38,1,Vencido,2026-03-05,GDBT,"Calle 140 #227, Col. Poniente",R03909725,Asignado,2026-01-10
+C0976874,Natalia Villarreal,S0112989392,151.14,3,Pendiente,2026-03-12,PDBT,"Calle 81 #840, Col. Poniente",,,
+C9718264,Marco Antonio Peña,S3279705675,0.00,0,Pagado,2026-03-05,1B,"Calle 194 #780, Col. Poniente",R78003682,En proceso,2026-01-23
+C8476109,Claudia Beltrán,S3441836713,0.00,0,Pagado,2026-02-19,1,"Calle 42 #413, Col. Poniente",R99276366,En proceso,2026-02-04
+C6532827,Roberto Jiménez,S3639747772,2415.63,1,En convenio,2026-03-03,1E,"Calle 19 #49, Col. Sur",,,
+C9082486,Alejandra Salazar,S9341502523,2025.67,0,Pendiente,2026-02-28,1A,"Calle 215 #394, Col. Oriente",,,
+C6548046,Ana López,S9370328920,583.87,3,En convenio,2026-03-05,PDBT,"Calle 140 #711, Col. Norte",R45762348,Cerrado,2026-01-23
