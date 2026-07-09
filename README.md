@@ -146,6 +146,3 @@ Para adaptar el chatbot puedes modificar:
 - Si se abre en Jupyter local, la logica de Python puede revisarse, pero la comunicacion entre JavaScript y Python debe adaptarse.
 - El CSV incluido contiene datos simulados y no debe reemplazar una base de datos real en produccion.
 
-## Licencia
-
-Este repositorio no incluye una licencia explicita. Si se va a publicar en GitHub, agrega un archivo `LICENSE` de acuerdo con el uso previsto del proyecto.
